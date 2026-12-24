@@ -1,24 +1,28 @@
 <div align="center">
 
-# akhand-lab
+<!-- Animated Multi-Color Gradient Wave Header -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,35:2563EB,70:7C3AED,100:06B6D4&height=210&section=header&text=akhand-lab&fontSize=62&fontColor=FFFFFF&fontAlignY=38&animation=twinkling&desc=Senior%20DevSecOps%20%26%20Cloud%20Architect%20%7C%207%2B%20Years&descAlignY=62&descSize=19" width="100%" alt="akhand-lab animated header" />
 
-**Senior DevSecOps & Cloud Architect** · 7+ Years in Enterprise Cloud, Security & Platform Governance
-
-*Translating business goals into secure, scalable multi-cloud architectures, automated landing zones, and delivery excellence.*
+<!-- Animated Typing Tagline (Adaptive Light / Dark Theme) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=760&height=42&lines=Senior+DevSecOps+%26+Cloud+Architect;7%2B+Years+in+Enterprise+Cloud+%26+Security;Azure+%C2%B7+AWS+%C2%B7+GCP+%C2%B7+Kubernetes+%C2%B7+Terraform;Zero-Trust+Landing+Zones+%26+GitOps+Automation" />
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=760&height=42&lines=Senior+DevSecOps+%26+Cloud+Architect;7%2B+Years+in+Enterprise+Cloud+%26+Security;Azure+%C2%B7+AWS+%C2%B7+GCP+%C2%B7+Kubernetes+%C2%B7+Terraform;Zero-Trust+Landing+Zones+%26+GitOps+Automation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=760&height=42&lines=Senior+DevSecOps+%26+Cloud+Architect;7%2B+Years+in+Enterprise+Cloud+%26+Security;Azure+%C2%B7+AWS+%C2%B7+GCP+%C2%B7+Kubernetes+%C2%B7+Terraform;Zero-Trust+Landing+Zones+%26+GitOps+Automation" alt="Animated typing tagline" />
+</picture>
 
 <br />
 
-[![GitHub](https://img.shields.io/badge/GitHub-akhand--lab-0F172A?style=flat-square)](https://github.com/akhand-lab)
-<!-- Replace the placeholder URLs below with your real profile links -->
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-1E293B?style=flat-square)](https://linkedin.com/in/your-handle)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Blog%20%26%20ADRs-1E293B?style=flat-square)](https://your-portfolio.dev)
-[![Email](https://img.shields.io/badge/Email-Contact%20Me-0F766E?style=flat-square)](mailto:your.email@example.com)
+<!-- Color-Coded Hero CTA Badges (Replace placeholder URLs below) -->
+[![GitHub](https://img.shields.io/badge/GitHub-akhand--lab-0F172A?style=for-the-badge)](https://github.com/akhand-lab)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://linkedin.com/in/your-handle)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Blog%20%26%20ADRs-7C3AED?style=for-the-badge)](https://your-portfolio.dev)
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-0D9488?style=for-the-badge)](mailto:your.email@example.com)
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2563EB,50:7C3AED,100:06B6D4&height=3&section=header" width="100%" alt="" />
 
-## Executive Profile
+## 🚀 Executive Profile
 
 Senior DevSecOps & Cloud Architect with **7+ years of experience** spanning **enterprise cloud architecture, shift-left security, Infrastructure as Code, and delivery leadership** across **Microsoft Azure, AWS, and GCP**.
 
@@ -28,13 +32,16 @@ Rather than focusing on tools in isolation, I align technology decisions with **
 - **Automation & DevSecOps:** Modular Terraform landing zones, policy-as-code, supply-chain security, automated drift detection, and GitOps delivery.
 - **Resilience, FinOps & Leadership:** Structured cloud migrations, RTO/RPO-driven DR, cost governance, team mentoring, and vendor delivery management.
 
-<p align="center">
-  <sub><strong>Design Principles:</strong> Scalable · Robust · Secure · Reliable · Portable · Governed · High Availability · Cost-Optimized · Backed Up · Compliant &amp; Monitored</sub>
-</p>
+<div align="center">
 
----
+<!-- 10 Scalability & Quality Pillars — Multi-Color Strip -->
+![Scalable](https://img.shields.io/badge/Scalable-2563EB?style=flat-square) ![Robust](https://img.shields.io/badge/Robust-4F46E5?style=flat-square) ![Secure](https://img.shields.io/badge/Secure-0D9488?style=flat-square) ![Reliable](https://img.shields.io/badge/Reliable-0284C7?style=flat-square) ![Portable](https://img.shields.io/badge/Portable-7C3AED?style=flat-square) ![Governed](https://img.shields.io/badge/Governed-9333EA?style=flat-square) ![High Availability](https://img.shields.io/badge/High%20Availability-059669?style=flat-square) ![Cost-Optimized](https://img.shields.io/badge/Cost--Optimized-D97706?style=flat-square) ![Backed Up](https://img.shields.io/badge/Backed%20Up-EA580C?style=flat-square) ![Compliant & Monitored](https://img.shields.io/badge/Compliant%20%26%20Monitored-E11D48?style=flat-square)
 
-## Architectural Pillars & Expertise
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:06B6D4,50:7C3AED,100:2563EB&height=2&section=header" width="100%" alt="" />
+
+## 🏛️ Architectural Pillars & Expertise
 
 | Pillar | Capabilities & Controls |
 | :--- | :--- |
@@ -46,9 +53,9 @@ Rather than focusing on tools in isolation, I align technology decisions with **
 | **Migration, HA & Disaster Recovery** | End-to-end waves (*Discovery → Assessment → Readiness → Cutover → Hypercare*), Azure Migrate, LRS/ZRS/GRS redundancy, VMSS across Availability Zones, Azure Site Recovery & RTO/RPO design. |
 | **Observability, FinOps & SRE** | Azure Monitor, Log Analytics, AMA with DCR filtering, Prometheus, Grafana, ELK Stack, OpenTelemetry; rightsizing, RIs / Savings Plans, waste cleanup & automated non-prod scheduling. |
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2563EB,50:7C3AED,100:06B6D4&height=2&section=header" width="100%" alt="" />
 
-## Reference Architecture Blueprints
+## 🗺️ Reference Architecture Blueprints
 
 ### 1. Enterprise Hub-and-Spoke & Governance
 
@@ -73,6 +80,16 @@ flowchart TB
     Gov -.->|"Guardrails & Telemetry"| Hub
     Gov -.->|"Guardrails & Telemetry"| AppSpoke
     Gov -.->|"Guardrails & Telemetry"| SharedSpoke
+
+    classDef onprem fill:#334155,stroke:#64748B,stroke-width:2px,color:#FFFFFF
+    classDef net fill:#1D4ED8,stroke:#60A5FA,stroke-width:2px,color:#FFFFFF
+    classDef gov fill:#6D28D9,stroke:#A78BFA,stroke-width:2px,color:#FFFFFF
+    classDef spoke fill:#0F766E,stroke:#2DD4BF,stroke-width:2px,color:#FFFFFF
+
+    class OnPrem onprem
+    class FW,GW,DNS net
+    class Entra,Policy,Mon gov
+    class AppSpoke,SharedSpoke spoke
 ```
 
 ### 2. DevSecOps Terraform & Delivery Pipeline
@@ -85,10 +102,26 @@ flowchart LR
     Cost --> Plan["Plan Artifact<br/>& Drift Check"]
     Plan --> Gate["Manual Approval<br/>(UAT / Prod Gate)"]
     Gate --> Apply["Apply / Deploy<br/>(Locked Remote State)"]
+
+    classDef git fill:#2563EB,stroke:#93C5FD,stroke-width:2px,color:#FFFFFF
+    classDef lint fill:#4F46E5,stroke:#A5B4FC,stroke-width:2px,color:#FFFFFF
+    classDef sec fill:#0D9488,stroke:#5EEAD4,stroke-width:2px,color:#FFFFFF
+    classDef cost fill:#D97706,stroke:#FCD34D,stroke-width:2px,color:#FFFFFF
+    classDef plan fill:#7C3AED,stroke:#C4B5FD,stroke-width:2px,color:#FFFFFF
+    classDef gate fill:#E11D48,stroke:#FDA4AF,stroke-width:2px,color:#FFFFFF
+    classDef apply fill:#059669,stroke:#6EE7B7,stroke-width:2px,color:#FFFFFF
+
+    class PR git
+    class Lint lint
+    class Sec sec
+    class Cost cost
+    class Plan plan
+    class Gate gate
+    class Apply apply
 ```
 
 <details>
-<summary><strong>Expand Enterprise Reference Details</strong> (CAF Hierarchy · Defense-in-Depth · Migration &amp; Vendor Lifecycles)</summary>
+<summary><strong>📂 Expand Enterprise Reference Details</strong> (CAF Hierarchy · Defense-in-Depth · Migration &amp; Vendor Lifecycles)</summary>
 
 <br />
 
@@ -123,24 +156,24 @@ Microsoft Entra ID Tenant
 
 </details>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:06B6D4,50:7C3AED,100:2563EB&height=2&section=header" width="100%" alt="" />
 
-## Technical Stack & Security Arsenal
+## 🛠️ Technical Stack & Security Arsenal
 
 | Category | Technologies |
 | :--- | :--- |
-| **Cloud Platforms** | ![Microsoft Azure](https://img.shields.io/badge/Microsoft%20Azure-1E293B?style=flat-square) ![AWS](https://img.shields.io/badge/AWS-1E293B?style=flat-square) ![GCP](https://img.shields.io/badge/GCP-1E293B?style=flat-square) |
-| **Governance & Identity** | ![Entra ID](https://img.shields.io/badge/Entra%20ID-1E293B?style=flat-square) ![Azure Policy](https://img.shields.io/badge/Azure%20Policy-1E293B?style=flat-square) ![RBAC & PIM](https://img.shields.io/badge/RBAC%20%26%20PIM-1E293B?style=flat-square) ![Microsoft CAF](https://img.shields.io/badge/Microsoft%20CAF-1E293B?style=flat-square) ![CIS / ISO 27001](https://img.shields.io/badge/CIS%20%2F%20ISO%2027001-1E293B?style=flat-square) |
-| **Containers & Orchestration** | ![Kubernetes](https://img.shields.io/badge/Kubernetes-1E293B?style=flat-square) ![Docker](https://img.shields.io/badge/Docker-1E293B?style=flat-square) ![Helm](https://img.shields.io/badge/Helm-1E293B?style=flat-square) ![Kustomize](https://img.shields.io/badge/Kustomize-1E293B?style=flat-square) |
-| **IaC & FinOps** | ![Terraform](https://img.shields.io/badge/Terraform-1E293B?style=flat-square) ![Ansible](https://img.shields.io/badge/Ansible-1E293B?style=flat-square) ![Packer](https://img.shields.io/badge/Packer-1E293B?style=flat-square) ![tflint](https://img.shields.io/badge/tflint-1E293B?style=flat-square) ![Infracost](https://img.shields.io/badge/Infracost-1E293B?style=flat-square) |
-| **CI/CD & GitOps** | ![Azure Repos / Pipelines](https://img.shields.io/badge/Azure%20DevOps-1E293B?style=flat-square) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-1E293B?style=flat-square) ![GitLab CI](https://img.shields.io/badge/GitLab%20CI-1E293B?style=flat-square) ![Jenkins](https://img.shields.io/badge/Jenkins-1E293B?style=flat-square) ![ArgoCD](https://img.shields.io/badge/ArgoCD-1E293B?style=flat-square) |
-| **Security & Compliance** | ![SAST / DAST](https://img.shields.io/badge/SAST%20%2F%20DAST-0F766E?style=flat-square) ![Defender for Cloud](https://img.shields.io/badge/Defender%20for%20Cloud-0F766E?style=flat-square) ![Trivy](https://img.shields.io/badge/Trivy-0F766E?style=flat-square) ![Checkov](https://img.shields.io/badge/Checkov-0F766E?style=flat-square) ![GitLeaks](https://img.shields.io/badge/GitLeaks-0F766E?style=flat-square) ![SonarQube](https://img.shields.io/badge/SonarQube-0F766E?style=flat-square) ![HashiCorp Vault](https://img.shields.io/badge/HashiCorp%20Vault-0F766E?style=flat-square) ![OPA](https://img.shields.io/badge/OPA-0F766E?style=flat-square) ![Cosign](https://img.shields.io/badge/Cosign-0F766E?style=flat-square) ![Falco](https://img.shields.io/badge/Falco-0F766E?style=flat-square) |
-| **Observability & SRE** | ![Azure Monitor](https://img.shields.io/badge/Azure%20Monitor%20%2F%20AMA-334155?style=flat-square) ![Prometheus](https://img.shields.io/badge/Prometheus-334155?style=flat-square) ![Grafana](https://img.shields.io/badge/Grafana-334155?style=flat-square) ![ELK Stack](https://img.shields.io/badge/ELK%20Stack-334155?style=flat-square) ![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-334155?style=flat-square) ![Alertmanager](https://img.shields.io/badge/Alertmanager-334155?style=flat-square) |
-| **Scripting & Systems** | ![Linux](https://img.shields.io/badge/Linux-334155?style=flat-square) ![Bash](https://img.shields.io/badge/Bash-334155?style=flat-square) ![Python](https://img.shields.io/badge/Python-334155?style=flat-square) ![Go](https://img.shields.io/badge/Go-334155?style=flat-square) ![Git](https://img.shields.io/badge/Git-334155?style=flat-square) |
+| **Cloud Platforms** | ![Microsoft Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=flat-square) ![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square) ![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat-square) |
+| **Governance & Identity** | ![Entra ID](https://img.shields.io/badge/Entra%20ID-0078D4?style=flat-square) ![Azure Policy](https://img.shields.io/badge/Azure%20Policy-2563EB?style=flat-square) ![RBAC & PIM](https://img.shields.io/badge/RBAC%20%26%20PIM-4F46E5?style=flat-square) ![Microsoft CAF](https://img.shields.io/badge/Microsoft%20CAF-6366F1?style=flat-square) ![CIS / ISO 27001](https://img.shields.io/badge/CIS%20%2F%20ISO%2027001-7C3AED?style=flat-square) |
+| **Containers & Orchestration** | ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square) ![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat-square) ![Kustomize](https://img.shields.io/badge/Kustomize-0284C7?style=flat-square) |
+| **IaC & FinOps** | ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square) ![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square) ![Packer](https://img.shields.io/badge/Packer-02A8EF?style=flat-square) ![tflint](https://img.shields.io/badge/tflint-6D28D9?style=flat-square) ![Infracost](https://img.shields.io/badge/Infracost-E11D48?style=flat-square) |
+| **CI/CD & GitOps** | ![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D7?style=flat-square) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square) ![GitLab CI](https://img.shields.io/badge/GitLab%20CI-FC6D26?style=flat-square) ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square) ![ArgoCD](https://img.shields.io/badge/ArgoCD-EF7B4D?style=flat-square) |
+| **Security & Compliance** | ![SAST / DAST](https://img.shields.io/badge/SAST%20%2F%20DAST-059669?style=flat-square) ![Defender for Cloud](https://img.shields.io/badge/Defender%20for%20Cloud-0078D4?style=flat-square) ![Trivy](https://img.shields.io/badge/Trivy-1904DA?style=flat-square) ![Checkov](https://img.shields.io/badge/Checkov-0D9488?style=flat-square) ![GitLeaks](https://img.shields.io/badge/GitLeaks-B91C1C?style=flat-square) ![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square) ![HashiCorp Vault](https://img.shields.io/badge/HashiCorp%20Vault-F59E0B?style=flat-square) ![OPA](https://img.shields.io/badge/OPA-7C3AED?style=flat-square) ![Cosign](https://img.shields.io/badge/Cosign-2563EB?style=flat-square) ![Falco](https://img.shields.io/badge/Falco-00AEC7?style=flat-square) |
+| **Observability & SRE** | ![Azure Monitor / AMA](https://img.shields.io/badge/Azure%20Monitor%20%2F%20AMA-0284C7?style=flat-square) ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square) ![ELK Stack](https://img.shields.io/badge/ELK%20Stack-005571?style=flat-square) ![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-F5A800?style=flat-square) ![Alertmanager](https://img.shields.io/badge/Alertmanager-DC2626?style=flat-square) |
+| **Scripting & Systems** | ![Linux](https://img.shields.io/badge/Linux-D97706?style=flat-square) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square) ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square) |
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2563EB,50:7C3AED,100:06B6D4&height=2&section=header" width="100%" alt="" />
 
-## Leadership, Governance & Delivery
+## 🤝 Leadership, Governance & Delivery
 
 | Area | Focus |
 | :--- | :--- |
@@ -149,9 +182,7 @@ Microsoft Entra ID Tenant
 | **Pre-Sales & Advisory** | Business-aligned estimations, proof-of-concept (POC) execution, techno-functional proposals, and stakeholder alignment. |
 | **Operational Governance** | Architecture Decision Records (ADRs), SOPs & runbooks, incident retrospectives, escalation matrices, and hypercare handover. |
 
----
-
-## Featured Labs & Reference Architectures
+## 📦 Featured Labs & Reference Architectures
 
 <!-- Replace the template entries below with links to your actual public repositories -->
 
@@ -162,9 +193,7 @@ Microsoft Entra ID Tenant
 | **[Add Repository Name](https://github.com/akhand-lab)** | *Example: Hardened GitOps Kubernetes platform with RBAC, secrets injection & TLS.* | Kubernetes · ArgoCD · Vault |
 | **[Add Repository Name](https://github.com/akhand-lab)** | *Example: Observability & FinOps starter kit with DCR log tuning and SLO dashboards.* | Azure Monitor · Prometheus · Grafana |
 
----
-
-## Certifications & Credentials
+## 🏆 Certifications & Credentials
 
 <!-- Replace placeholders with your verified, active certifications (or remove unused rows) -->
 
@@ -175,28 +204,26 @@ Microsoft Entra ID Tenant
 | *[Add Certification — e.g., HashiCorp Terraform / Vault Associate]* | HashiCorp | Active / Planned |
 | *[Add Certification — e.g., AWS Solutions Architect / Security Specialty]* | AWS | Active / Planned |
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:06B6D4,50:7C3AED,100:2563EB&height=2&section=header" width="100%" alt="" />
 
-## GitHub Activity
+## 📊 GitHub Activity
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=akhand-lab&show_icons=true&hide_border=true&bg_color=00000000&title_color=E2E8F0&text_color=94A3B8&icon_color=2DD4BF&rank_icon=github" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=akhand-lab&show_icons=true&hide_border=true&bg_color=00000000&title_color=0F172A&text_color=475569&icon_color=0F766E&rank_icon=github" />
-  <img alt="akhand-lab GitHub stats" height="165" src="https://github-readme-stats.vercel.app/api?username=akhand-lab&show_icons=true&hide_border=true&bg_color=00000000&title_color=0F172A&text_color=475569&icon_color=0F766E&rank_icon=github" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=akhand-lab&show_icons=true&hide_border=true&bg_color=00000000&title_color=38BDF8&text_color=CBD5E1&icon_color=A78BFA&rank_icon=github" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=akhand-lab&show_icons=true&hide_border=true&bg_color=00000000&title_color=2563EB&text_color=334155&icon_color=7C3AED&rank_icon=github" />
+  <img alt="akhand-lab GitHub stats" height="165" src="https://github-readme-stats.vercel.app/api?username=akhand-lab&show_icons=true&hide_border=true&bg_color=00000000&title_color=2563EB&text_color=334155&icon_color=7C3AED&rank_icon=github" />
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=akhand-lab&hide_border=true&background=00000000&ring=2DD4BF&fire=2DD4BF&currStreakLabel=E2E8F0&sideLabels=94A3B8&currStreakNum=E2E8F0&sideNums=E2E8F0&dates=64748B" />
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=akhand-lab&hide_border=true&background=00000000&ring=0F766E&fire=0F766E&currStreakLabel=0F172A&sideLabels=475569&currStreakNum=0F172A&sideNums=0F172A&dates=64748B" />
-  <img alt="akhand-lab GitHub streak" height="165" src="https://streak-stats.demolab.com?user=akhand-lab&hide_border=true&background=00000000&ring=0F766E&fire=0F766E&currStreakLabel=0F172A&sideLabels=475569&currStreakNum=0F172A&sideNums=0F172A&dates=64748B" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=akhand-lab&hide_border=true&background=00000000&ring=38BDF8&fire=F472B6&currStreakLabel=A78BFA&sideLabels=CBD5E1&currStreakNum=FFFFFF&sideNums=E2E8F0&dates=94A3B8" />
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=akhand-lab&hide_border=true&background=00000000&ring=2563EB&fire=EC4899&currStreakLabel=7C3AED&sideLabels=475569&currStreakNum=0F172A&sideNums=0F172A&dates=64748B" />
+  <img alt="akhand-lab GitHub streak" height="165" src="https://streak-stats.demolab.com?user=akhand-lab&hide_border=true&background=00000000&ring=2563EB&fire=EC4899&currStreakLabel=7C3AED&sideLabels=475569&currStreakNum=0F172A&sideNums=0F172A&dates=64748B" />
 </picture>
 
 </div>
 
----
-
-## Connect
+## 📬 Connect
 
 Open to collaborating on **enterprise cloud architecture**, **DevSecOps automation**, **cloud migrations**, **FinOps governance**, and **platform leadership**.
 
@@ -205,11 +232,14 @@ Open to collaborating on **enterprise cloud architecture**, **DevSecOps automati
 - **Portfolio / Blog:** [your-portfolio.dev](https://your-portfolio.dev)
 - **Email:** [your.email@example.com](mailto:your.email@example.com)
 
+<!-- Animated Multi-Color Gradient Wave Footer -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,35:7C3AED,70:2563EB,100:0F172A&height=120&section=footer&text=Build%20Secure.%20Scale%20Smart.%20Lead%20with%20Architecture.&fontSize=18&fontColor=FFFFFF&fontAlignY=72&animation=fadeIn" width="100%" alt="akhand-lab animated footer" />
+
 <!--
 Quick Customization Checklist (delete this comment once updated):
 1. Update LinkedIn, Portfolio/Blog, and Email links in both the header and Connect section.
 2. Add quantified career highlights (e.g., workload scale, migration downtime, cost savings) to Executive Profile if verified.
 3. Replace placeholder rows in "Featured Labs & Reference Architectures" with your real repositories.
 4. Add your verified certifications (and issue dates/IDs if desired) in "Certifications & Credentials".
-5. Optionally trim any tools in "Technical Stack & Security Arsenal" that you don't actively work with.
+5. Optionally tweak header animation (`twinkling`, `fadeIn`, `scaleIn`, `blinking`) or gradient hex stops in capsule-render URLs.
 -->
