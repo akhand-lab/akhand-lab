@@ -1,22 +1,28 @@
 <div align="center">
 
-<!-- Animated Multi-Color Gradient Wave Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,35:2563EB,70:7C3AED,100:06B6D4&height=210&section=header&text=akhand-lab&fontSize=62&fontColor=FFFFFF&fontAlignY=38&animation=twinkling&desc=Senior%20DevSecOps%20%26%20Cloud%20Architect%20%7C%207%2B%20Years&descAlignY=62&descSize=19" width="100%" alt="akhand-lab animated header" />
-
-<!-- Animated Typing Tagline (Adaptive Light / Dark Theme) -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=760&height=42&lines=Senior+DevSecOps+%26+Cloud+Architect;7%2B+Years+in+Enterprise+Cloud+%26+Security;Azure+%C2%B7+AWS+%C2%B7+GCP+%C2%B7+Kubernetes+%C2%B7+Terraform;Zero-Trust+Landing+Zones+%26+GitOps+Automation" />
-  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=760&height=42&lines=Senior+DevSecOps+%26+Cloud+Architect;7%2B+Years+in+Enterprise+Cloud+%26+Security;Azure+%C2%B7+AWS+%C2%B7+GCP+%C2%B7+Kubernetes+%C2%B7+Terraform;Zero-Trust+Landing+Zones+%26+GitOps+Automation" />
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=760&height=42&lines=Senior+DevSecOps+%26+Cloud+Architect;7%2B+Years+in+Enterprise+Cloud+%26+Security;Azure+%C2%B7+AWS+%C2%B7+GCP+%C2%B7+Kubernetes+%C2%B7+Terraform;Zero-Trust+Landing+Zones+%26+GitOps+Automation" alt="Animated typing tagline" />
-</picture>
+<!-- Custom Animated Control-Plane Hero Banner -->
+<img src="./assets/banner.svg" width="100%" alt="Cloud Architecture, DevSecOps & Applied AI Control Plane Banner" />
 
 <br />
 
-<!-- Color-Coded Hero CTA Badges (Replace placeholder URLs below) -->
-[![GitHub](https://img.shields.io/badge/GitHub-akhand--lab-0F172A?style=for-the-badge)](https://github.com/akhand-lab)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://linkedin.com/in/your-handle)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Blog%20%26%20ADRs-7C3AED?style=for-the-badge)](https://your-portfolio.dev)
-[![Email](https://img.shields.io/badge/Email-Contact%20Me-0D9488?style=for-the-badge)](mailto:your.email@example.com)
+<!-- Animated Monospace Typing Tagline (Adaptive Light / Dark Theme) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=820&height=42&lines=Large-Scale+Workload+Migrations+%7C+FinOps+%7C+High+Availability+%26+DR;Enterprise+Landing+Zones+%7C+Zero-Trust+Automation+%7C+MCP%2C+RAG+%26+AI+Agents;Cloud+Architecture+%C2%B7+DevSecOps+%C2%B7+Applied+AI+%7C+7%2B+Years+Experience" />
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=1000&color=2997D8&center=true&vCenter=true&width=820&height=42&lines=Large-Scale+Workload+Migrations+%7C+FinOps+%7C+High+Availability+%26+DR;Enterprise+Landing+Zones+%7C+Zero-Trust+Automation+%7C+MCP%2C+RAG+%26+AI+Agents;Cloud+Architecture+%C2%B7+DevSecOps+%C2%B7+Applied+AI+%7C+7%2B+Years+Experience" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=1000&color=2997D8&center=true&vCenter=true&width=820&height=42&lines=Large-Scale+Workload+Migrations+%7C+FinOps+%7C+High+Availability+%26+DR;Enterprise+Landing+Zones+%7C+Zero-Trust+Automation+%7C+MCP%2C+RAG+%26+AI+Agents;Cloud+Architecture+%C2%B7+DevSecOps+%C2%B7+Applied+AI+%7C+7%2B+Years+Experience" alt="Animated typing tagline" />
+</picture>
+
+<h3>🔐 Cloud Architecture · DevSecOps Automation · Applied AI Systems</h3>
+
+**Enterprise Infrastructure · Zero-Trust Security · FinOps Governance · Agentic Workflows**
+
+<br />
+
+<!-- Two-Tone Hero CTA Badges (Replace placeholder URLs below) -->
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&labelColor=555555)](https://linkedin.com/in/your-handle)
+[![GitHub](https://img.shields.io/badge/GITHUB-REPOSITORIES-0F172A?style=for-the-badge&logo=github&logoColor=white&labelColor=555555)](https://github.com/akhand-lab?tab=repositories)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-BLOG%20%26%20ADRS-7C3AED?style=for-the-badge&labelColor=555555)](https://your-portfolio.dev)
+[![Email](https://img.shields.io/badge/EMAIL-CONTACT%20ME-0D9488?style=for-the-badge&labelColor=555555)](mailto:your.email@example.com)
 
 </div>
 
@@ -31,6 +37,7 @@ Rather than focusing on tools in isolation, I align technology decisions with **
 - **Architecture & Governance:** Cloud Adoption Framework (CAF), Management Group hierarchies, hub-and-spoke networking, and defense-in-depth security controls.
 - **Automation & DevSecOps:** Modular Terraform landing zones, policy-as-code, supply-chain security, automated drift detection, and GitOps delivery.
 - **Resilience, FinOps & Leadership:** Structured cloud migrations, RTO/RPO-driven DR, cost governance, team mentoring, and vendor delivery management.
+- **Applied AI & Agentic Systems:** Exploring and integrating MCP servers, RAG pipelines, and AI agents into secure cloud and DevSecOps workflows.
 
 <div align="center">
 
@@ -52,6 +59,7 @@ Rather than focusing on tools in isolation, I align technology decisions with **
 | **Application System Design** | Microservices vs. monolith trade-offs, API gateways & service mesh, state & caching strategies, and asynchronous messaging / event-driven patterns. |
 | **Migration, HA & Disaster Recovery** | End-to-end waves (*Discovery → Assessment → Readiness → Cutover → Hypercare*), Azure Migrate, LRS/ZRS/GRS redundancy, VMSS across Availability Zones, Azure Site Recovery & RTO/RPO design. |
 | **Observability, FinOps & SRE** | Azure Monitor, Log Analytics, AMA with DCR filtering, Prometheus, Grafana, ELK Stack, OpenTelemetry; rightsizing, RIs / Savings Plans, waste cleanup & automated non-prod scheduling. |
+| **Applied AI & Agentic Systems** | Model Context Protocol (MCP), Retrieval-Augmented Generation (RAG), AI agent orchestration, secure LLM integration & automated operational workflows. |
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2563EB,50:7C3AED,100:06B6D4&height=2&section=header" width="100%" alt="" />
 
@@ -169,6 +177,7 @@ Microsoft Entra ID Tenant
 | **CI/CD & GitOps** | ![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D7?style=flat-square) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square) ![GitLab CI](https://img.shields.io/badge/GitLab%20CI-FC6D26?style=flat-square) ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square) ![ArgoCD](https://img.shields.io/badge/ArgoCD-EF7B4D?style=flat-square) |
 | **Security & Compliance** | ![SAST / DAST](https://img.shields.io/badge/SAST%20%2F%20DAST-059669?style=flat-square) ![Defender for Cloud](https://img.shields.io/badge/Defender%20for%20Cloud-0078D4?style=flat-square) ![Trivy](https://img.shields.io/badge/Trivy-1904DA?style=flat-square) ![Checkov](https://img.shields.io/badge/Checkov-0D9488?style=flat-square) ![GitLeaks](https://img.shields.io/badge/GitLeaks-B91C1C?style=flat-square) ![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square) ![HashiCorp Vault](https://img.shields.io/badge/HashiCorp%20Vault-F59E0B?style=flat-square) ![OPA](https://img.shields.io/badge/OPA-7C3AED?style=flat-square) ![Cosign](https://img.shields.io/badge/Cosign-2563EB?style=flat-square) ![Falco](https://img.shields.io/badge/Falco-00AEC7?style=flat-square) |
 | **Observability & SRE** | ![Azure Monitor / AMA](https://img.shields.io/badge/Azure%20Monitor%20%2F%20AMA-0284C7?style=flat-square) ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square) ![ELK Stack](https://img.shields.io/badge/ELK%20Stack-005571?style=flat-square) ![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-F5A800?style=flat-square) ![Alertmanager](https://img.shields.io/badge/Alertmanager-DC2626?style=flat-square) |
+| **Applied AI & Agents** | ![MCP](https://img.shields.io/badge/MCP-7C3AED?style=flat-square) ![RAG](https://img.shields.io/badge/RAG-6366F1?style=flat-square) ![AI Agents](https://img.shields.io/badge/AI%20Agents-06B6D4?style=flat-square) ![Agentic Workflows](https://img.shields.io/badge/Agentic%20Workflows-EC4899?style=flat-square) |
 | **Scripting & Systems** | ![Linux](https://img.shields.io/badge/Linux-D97706?style=flat-square) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square) ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square) |
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2563EB,50:7C3AED,100:06B6D4&height=2&section=header" width="100%" alt="" />
