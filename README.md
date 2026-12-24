@@ -193,14 +193,13 @@ Microsoft Entra ID Tenant
 
 ## 📦 Featured Labs & Reference Architectures
 
-<!-- Replace the template entries below with links to your actual public repositories -->
-
 | Repository | Description | Stack |
 | :--- | :--- | :--- |
-| **[Add Repository Name](https://github.com/akhand-lab)** | *Example: Modular CAF-aligned Azure hub-and-spoke landing zone with policy guardrails.* | Terraform · Azure · Azure Policy |
-| **[Add Repository Name](https://github.com/akhand-lab)** | *Example: Reusable DevSecOps YAML pipelines with GitLeaks, Checkov, Trivy & Infracost.* | Azure DevOps · GitHub Actions |
-| **[Add Repository Name](https://github.com/akhand-lab)** | *Example: Hardened GitOps Kubernetes platform with RBAC, secrets injection & TLS.* | Kubernetes · ArgoCD · Vault |
-| **[Add Repository Name](https://github.com/akhand-lab)** | *Example: Observability & FinOps starter kit with DCR log tuning and SLO dashboards.* | Azure Monitor · Prometheus · Grafana |
+| **[terraform-azure-modular-lab](https://github.com/akhand-lab/terraform-azure-modular-lab)** | Production-grade Azure Terraform showcasing reusable modules, `for_each`, `dynamic` blocks, `data` blocks, validation & remote state locking. | Terraform · Azure · TFLint |
+| **[azure-enterprise-landing-zone](https://github.com/akhand-lab/azure-enterprise-landing-zone)** | CAF-aligned Enterprise Landing Zone with Management Groups, Hub-and-Spoke Azure Firewall, Private DNS, Azure Policy & AMA/DCR. | Terraform · Azure · CAF |
+| **[devsecops-pipeline-templates](https://github.com/akhand-lab/devsecops-pipeline-templates)** | Reusable GitHub Actions & Azure DevOps YAML pipelines with OIDC, `GitLeaks`, `Checkov`, `Trivy`, `Infracost`, SBOM & drift detection. | GitHub Actions · Azure DevOps |
+| **[git-github-governance-blueprint](https://github.com/akhand-lab/git-github-governance-blueprint)** | Trunk-based Git/GitHub starter kit: `CODEOWNERS`, PR/ADR templates, Ruleset JSON & Conventional Commit checks. | Git · GitHub · Governance |
+| **[applied-ai-devsecops-agents](https://github.com/akhand-lab/applied-ai-devsecops-agents)** | FastMCP server with read-only Terraform/FinOps/Dockerfile tools, local ADR/runbook RAG prototype & agentic workflows. | Python · MCP · RAG · AI Agents |
 
 ## 🏆 Certifications & Credentials
 
